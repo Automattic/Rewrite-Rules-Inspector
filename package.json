@@ -2,6 +2,6 @@
   "name": "rewrite-rules-inspector",
   "private": true,
   "devDependencies": {
-    "@wordpress/env": "^12.2.0"
+    "@wordpress/env": "^12.3.0"
   }
 }
